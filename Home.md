@@ -34,3 +34,20 @@ The one thing that does need to be installed for it to function is Java 17 or ne
 4. 
     Once your installation directory is set, you should see any cars you currently have installed in the "Installed Cars" section.  
     ![Picture](https://imgur.com/Njjjp8l.png)
+
+
+
+# Installing Cars
+
+Cars can be installed in a few different formats.
+- `.zip` files
+- `.rar` files
+- Folders
+
+All of these methods support installing multiple nested cars.  
+So say you download a zip file with 2 cars in it, you only need to give CCM the zip file and both cars will be installed.
+
+All formats support being installed by drag-and-dropping the file into the "Installed Cars" window.
+
+You can also click the "Install Car(s) from Folder" or "Install Car(s) from Archive" buttons to open a new File Explorer window to select the car(s) to install.
+![Picture](https://imgur.com/NbnPbCJ.png)
