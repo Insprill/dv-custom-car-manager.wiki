@@ -49,5 +49,15 @@ So say you download a zip file with 2 cars in it, you only need to give CCM the 
 
 All formats support being installed by drag-and-dropping the file into the "Installed Cars" window.
 
-You can also click the "Install Car(s) from Folder" or "Install Car(s) from Archive" buttons to open a new File Explorer window to select the car(s) to install.
+You can also click the "Install Car(s) from Folder" or "Install Car(s) from Archive" buttons to open a new File Explorer window to select the car(s) to install.  
 ![Picture](https://imgur.com/NbnPbCJ.png)
+
+
+
+# Deleting cars
+
+Cars can be deleted by pressing the "Delete" button next to them.  
+![Picture](https://imgur.com/ltEdAQi.png)  
+You will get a confirmation box ensuring you want to delete the car before it's deleted.  
+![Picture](https://imgur.com/FKJoblO.png)  
+Deleted cars will be moved to your recycle bin so they can be recovered if need be.
