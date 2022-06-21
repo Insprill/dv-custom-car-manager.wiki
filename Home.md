@@ -54,6 +54,12 @@ You can also click the "Install Car(s) from Folder" or "Install Car(s) from Arch
 
 
 
+# Updating cars
+
+Cars can be updated by simply installing them again. CCM will automatically find the old version, remove it, and install the new one.
+
+
+
 # Deleting cars
 
 Cars can be deleted by pressing the "Delete" button next to them.  
