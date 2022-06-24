@@ -33,7 +33,7 @@ The one thing that does need to be installed for it to function is Java 17 or ne
 
 4. 
     Once your installation directory is set, you should see any cars you currently have installed in the "Installed Cars" section.  
-    ![Picture](https://imgur.com/Njjjp8l.png)
+    ![Picture](https://imgur.com/42TK7kR.png)
 
 
 
