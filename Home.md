@@ -4,7 +4,7 @@ Note that throughout this wiki Custom Car Manager is frequently referred to as *
 # Installation
 Once you download the .zip file from Nexus Mods, unzip it and retrieve the executable inside. This executable is the program.  
 Custom Car Manager doesn't need any installation as everything needed is bundled into the executable.  
-The one thing that does need to be installed for it to function is Java 17 or newer. That can be downloaded [here](https://download.oracle.com/java/17/archive/jdk-17.0.4_windows-x64_bin.exe).
+The one thing that does need to be installed for it to function is Java 17 or newer. That can be downloaded [here](https://adoptium.net/temurin/archive/?version=17).
 
 # Setup
 1. 
